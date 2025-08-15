@@ -1,0 +1,36 @@
+{
+    "extends": "@tsconfig/node20/tsconfig.json",
+    "compilerOptions": {
+        "types": ["node"],
+        "target": "esnext",
+        "module": "esnext",
+        "lib": ["ES2023"],
+        "sourceMap": true,
+        "moduleResolution": "bundler",
+        "resolveJsonModule": true,
+        "isolatedModules": false,
+        "skipLibCheck": true,
+        "strict": true,
+        "strictPropertyInitialization": false,
+        "allowJs": true,
+        "checkJs": true,
+        "esModuleInterop": true,
+        "forceConsistentCasingInFileNames": true,
+        "outDir": "build",
+        "rootDir": "src",
+        "baseUrl": ".",
+        "paths": {
+            "@/*": ["src/*"]
+        },
+        "incremental": true,
+        "removeComments": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "suppressExcessPropertyErrors": false
+    },
+    "tsc-alias": {
+        "resolveFullPaths": true
+    },
+    "include": ["src/**/*.ts", "src/**/*.test.ts"],
+    "exclude": ["node_modules", "build"]
+}

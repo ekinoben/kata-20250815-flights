@@ -1,0 +1,28 @@
+Departure Time,Destination,IATA,Flight No,Sunday,Monday,Tuesday,Wednesday,Thursday,Friday,Saturday
+09:00,Antigua,ANU,INV033,,,x,,,,
+10:00,Antigua,ANU,INV033,,,,,x,,x
+11:05,Barbados,BGI,INV029,x,x,x,x,x,x,x
+12:20,Cancun,CUN,INV093,,,x,,,,
+09:00,Grenada,GND,INV089,,x,,,,,
+10:10,Grenada,GND,INV089,,,,,,x,
+10:15,Havana,HAV,INV063,,,x,,,,
+10:15,Havana,HAV,INV063,,x,,,x,,
+10:15,Las Vegas,LAS,INV043,x,,,,,x,x
+10:25,Las Vegas,LAS,INV043,,,,,x,,
+10:35,Las Vegas,LAS,INV043,,x,x,x,,,
+15:35,Las Vegas,LAS,INV044,x,x,x,x,x,x,x
+12:25,Montego Bay,MBJ,INV065,,,,x,,,
+12:40,Montego Bay,MBJ,INV065,x,,,,,,
+10:10,Orlando,MCO,INV049,x,,,,,,
+10:15,Orlando,MCO,INV027,,,,x,,,
+11:00,Orlando,MCO,INV027,,x,,,,,
+11:10,Orlando,MCO,INV049,,x,,,,,
+11:20,Orlando,MCO,INV027,,,,,,x,x
+11:35,Orlando,MCO,INV027,,,,,x,,
+11:45,Orlando,MCO,INV027,x,,x,,,,
+11:45,Orlando,MCO,INV049,,,,x,,,
+13:00,Orlando,MCO,INV015,x,x,x,x,x,x,x
+09:00,St Lucia,UVF,INV089,,x,,,,,
+09:00,St Lucia,UVF,INV097,x,,,,,,
+10:10,St Lucia,UVF,INV089,,,,,,x,
+09:00,Tobago,TAB,INV097,x,,,,,,
